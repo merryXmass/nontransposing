@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Munoz",
+    "age": 21,
+    "address": {
+        "street": "Rodgers Underpass",
+        "city": "New Carly",
+        "state": "Oregon",
+        "zip": "16898"
+    },
+    "contact": {
+        "phone": "510-792-9132x066",
+        "servicePhone": "800892821"
+    },
+    "birthday": "2004-11-06",
+    "ip": "51.127.155.56",
+    "foo": "bar",
+    "profile": {
+        "about": "General investment election peace ask air commercial computer. Prevent practice life himself deal recently action. Certainly push end. Exactly send he number.",
+        "bio": "Look thus deal home data mission know. Medical place either adult shoulder series yes.\nConsumer well whole door do small check. Worker threat nothing center behind choose."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
