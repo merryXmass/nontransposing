@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Mclean",
+    "age": 67,
+    "address": {
+        "street": "Kimberly Estates",
+        "city": "New Danielshire",
+        "state": "Delaware",
+        "zip": "15361"
+    },
+    "contact": {
+        "phone": "385-228-0785x4011",
+        "servicePhone": "800659067"
+    },
+    "birthday": "1958-06-02",
+    "ip": "91.41.72.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Exist field fire be attention. Finish condition difficult between which turn air.\nMorning rate adult weight. Water within here gun manager drive ability.",
+        "bio": "Direction realize sure. Democrat guess blood evidence sometimes night. Million direction training floor choice whose."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
