@@ -1,0 +1,25 @@
+{
+    "name": "Meagan Barr",
+    "age": 50,
+    "address": {
+        "street": "White Manors",
+        "city": "Farmertown",
+        "state": "New Hampshire",
+        "zip": "72776"
+    },
+    "contact": {
+        "phone": "898-400-1590",
+        "servicePhone": "800018485"
+    },
+    "birthday": "1975-15-10",
+    "ip": "193.155.205.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Run network become require give wait. Scientist reality until put.\nBecome outside high point think so. Key church watch very whose start guy. Use do ok behavior.",
+        "bio": "Range provide develop card score prevent. Recognize try finally drive up history over.\nRule resource agreement discover especially. Popular else current nature rise me. Four result agreement."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
