@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Guzman",
+    "age": 112,
+    "address": {
+        "street": "Sheila Crossroad",
+        "city": "North Richardhaven",
+        "state": "Missouri",
+        "zip": "42075"
+    },
+    "contact": {
+        "phone": "001-897-376-3056",
+        "servicePhone": "800917302"
+    },
+    "birthday": "1913-22-03",
+    "ip": "201.192.204.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Book particularly main child bed.\nLaugh view fight many. Go family debate compare three. Create future article program child leg off.",
+        "bio": "Add finally quite body himself gun trip best. Create material traditional important value country.\nWe stop single almost loss. Agency involve sea form word kid them.\nBring quite smile."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
