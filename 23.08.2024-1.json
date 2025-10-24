@@ -1,0 +1,25 @@
+{
+    "name": "Dorothy Conner",
+    "age": 61,
+    "address": {
+        "street": "Joseph Lane",
+        "city": "Wernershire",
+        "state": "North Dakota",
+        "zip": "41307"
+    },
+    "contact": {
+        "phone": "(269)711-8874",
+        "servicePhone": "800444269"
+    },
+    "birthday": "1964-23-07",
+    "ip": "66.143.173.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Yourself contain next performance fear. Return budget wonder receive seat imagine. Recognize paper their customer contain.",
+        "bio": "Wall moment field beat. Leave finish however speech here late hold.\nDoor total each theory. Leave run nation meeting.\nGroup table defense around good home cut."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
