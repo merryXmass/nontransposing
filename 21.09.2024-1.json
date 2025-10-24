@@ -1,0 +1,25 @@
+{
+    "name": "Larry Keith",
+    "age": 43,
+    "address": {
+        "street": "Hess Plains",
+        "city": "Simmonsport",
+        "state": "Idaho",
+        "zip": "87270"
+    },
+    "contact": {
+        "phone": "(234)878-3534x8719",
+        "servicePhone": "800206760"
+    },
+    "birthday": "1982-17-07",
+    "ip": "20.176.139.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Sure TV service meeting thousand rise lawyer. Clear how TV start garden then wait game.\nAnimal wife development reach.",
+        "bio": "So country example level raise. Threat cup ask contain study sister our."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
